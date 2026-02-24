@@ -1,0 +1,291 @@
+# ============================================
+# iOS/Mobile Ultimate .gitignore
+# Updated for latest iOS/Xcode development
+# ============================================
+
+# macOS System Files
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+**/.DS_Store
+**/.DS_Store?
+**/.Spotlight-V100
+**/.Trashes
+**/ehthumbs.db
+**/Thumbs.db
+
+# Temporary & Backup Files
+*~
+*.swp
+*.lock
+*.temp
+*.tmp
+*.backup
+*.bak
+*.old
+*.orig
+*.save
+
+# Xcode Specific Files
+# ====================
+# Build directories
+build/
+DerivedData/
+*.build/
+*.xcarchive/
+Previews/
+
+# User-specific files
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad
+*.xcscmblueprint
+
+# Project files (except essentials)
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/xcuserdata/
+*.xcodeproj/xcuserdata/*.xcuserdatad
+!*.xcodeproj/xcuserdata/*.xcscheme
+
+# Workspace files
+*.xcworkspace/*
+!*.xcworkspace/contents.xcworkspacedata
+!*.xcworkspace/xcuserdata/
+*.xcworkspace/xcuserdata/*.xcuserdatad
+
+# Interface Builder
+*.nib
+*.storyboardc
+*.xib~
+
+# User settings files
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+
+# Build products
+*.ipa
+*.app
+*.dSYM
+*.dSYM.zip
+*.framework
+*.xctest
+
+# Package Manager Files
+# =====================
+
+# CocoaPods
+Pods/
+Podfile.lock
+*.xcworkspace
+!default.xcworkspace
+
+# Carthage
+Carthage/Build/
+Carthage/Checkouts/
+Cartfile.resolved
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+**/.swiftpm/
+**/.build/
+
+# Distribution & Signing Files
+# ============================
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.cer
+*.pem
+*.entitlements
+*.appex
+*.pkg
+
+# Development & Environment Files
+# ===============================
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+fastlane/README.md
+Gemfile.lock
+fastlane/.env
+fastlane/.env.default
+
+# API Keys & Secrets
+GoogleService-Info.plist
+GoogleService-Info-*.plist
+google-services.json
+firebase-config.json
+secrets.plist
+keys.plist
+config.plist
+*.env
+.env.local
+.env.production
+.env.development
+Secrets.swift
+APIConfig.swift
+Credentials.swift
+
+# Testing & Debugging
+# ===================
+*.trace
+*.template
+*.gcda
+*.gcno
+*.profdata
+*.result
+test-results/
+TestResults/
+coverage/
+*.coverage
+
+# Crashlytics/Firebase
+com.crashlytics/
+com.crashlytics.sdk/
+crashlytics.properties
+fabric.properties
+
+# IDE Specific Files
+# ==================
+
+# AppCode (JetBrains)
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Visual Studio
+.vs/
+
+# Multi-platform Development Files
+# ================================
+
+# Flutter
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.dart_tool/
+.flutter/
+generated_plugin_registrant.*
+
+# React Native
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.expo/
+.expo-shared/
+*.jks
+*.p8
+*.keystore
+
+# Kotlin Multiplatform
+.gradle/
+.ktor/
+
+# Code Quality Tools
+# ==================
+
+# SwiftLint
+.swiftlint.yml
+
+# SwiftFormat
+.swiftformat
+
+# Danger
+dangerfile.swift
+Dangerfile.swift
+Dangerfile.*.swift
+
+# Tuist
+.tuist-cache/
+.tuist-bin/
+Tuist/
+
+# App Store Connect
+*.itmsp
+*.itpc
+*.metadata
+
+# Documentation
+docs/_build/
+docs/_static/
+docs/_templates/
+
+# Playgrounds
+*.playground/
+
+# Local Development Environments
+.devcontainer/
+.gitpod.yml
+
+# ============================================
+# Add project-specific ignores below this line
+# ============================================
+
+# Example project-specific ignores:
+# /Vendor/
+# /ThirdParty/
+# /Generated/
+# /LocalAssets/
+# /CustomConfigurations/
+
+# Database files (if any)
+*.db
+*.sqlite
+*.sqlite3
+*.realm
+
+# Log files
+*.log
+logs/
+
+# Reports
+report/
+reports/
+*.html
+*.xml
+*.json
+
+# Xcode 15 Cloud
+.xcodecloud/
+.xcode/
+
+# Swift 6+ Packages
+.swiftpm/
+Package.resolved
+
+# VisionOS Support (if applicable)
+*.xrproject/
+
+# SPM with Xcode 15+
+.build/
+.swiftpm/
+**/.build/
+**/.swiftpm/
+Package.resolved
+*.xcodeproj/*.xcodeproj
+
+To-Do-List-App/
